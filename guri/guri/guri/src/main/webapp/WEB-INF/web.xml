@@ -1,0 +1,19 @@
+<web-app xmlns="https://jakarta.ee.xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_6_1.xsd">
+  
+  <!--서블렛은 서블렛끼리 서블랫 매핑은 매핑끼리 모아두면 
+  오류 날때 확인 빠르니 서로 모아두기-->
+  
+  <servlet>
+    <servlet-name>info</servlet-name>
+    <servlet-class>com.guri.guri.InfoServlet</servlet-class>
+    <load-on-startup>1</load-on-startup>
+  </servlet>   
+  <servlet-mapping>
+    <servlet-name>info</servlet-name>
+    <url-pattern>/info</url-pattern>
+    <url-pattern>/about</url-pattern>
+  </servlet-mapping>  
+  <display-name>guri</display-name>
+</web-app>

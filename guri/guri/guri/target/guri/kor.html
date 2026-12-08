@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="utf-8">
+        <title>Post 확인</title>
+    </head>
+    <body>
+        <h1>Parameter와 인코딩</h1>
+
+        <h2>method="post"</h2>        
+        <form action="kor-euckr" method="post">
+            <p>제목<input type="text" name="name" value="charset"></p>
+            <p>내용<textarea name="content">안녕하세요</textarea></p>
+            <p><button type="submit">POST으로 보내기</button></p>
+        </form>
+
+        <h2>method="post"</h2>
+        <form action="kor" method="post">
+            <p>제목<input type="text" name="name" value="charset"></p>
+            <p><textarea name="content">안녕하세요</textarea></p>
+            <p><button type="submit">POST로 보내기</button></p>
+        </form>
+    </body>
+</html>
