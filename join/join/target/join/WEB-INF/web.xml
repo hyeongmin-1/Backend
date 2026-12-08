@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app  xmlns="https://jakarta.ee/xml/ns/jakartaee"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_6_1.xsd"
+version="6.1">
+  <display-name>Archetype Created Web Application</display-name>
+  <filter>
+    <filter-name>encoding</filter-name>
+    <filter-class>com.join.join.EncodingFilter</filter-class>
+    <init-param>
+      <param-name>encoding</param-name>
+      <param-value>UTF-8</param-value>
+    </init-param>
+  </filter>
+  <filter>
+    <filter-name>log</filter-name>
+    <filter-class>com.join.join.LogFilter</filter-class>
+  </filter>
+  <filter>
+    <filter-name>first</filter-name>
+    <filter-class>com.join.join.FirstFilter</filter-class>
+  </filter>
+
+  <filter-mapping>
+    <filter-name>encoding</filter-name>
+    <url-pattern>/*</url-pattern>
+  </filter-mapping>
+  <filter-mapping>
+    <filter-name>log</filter-name>
+    <url-pattern>/*</url-pattern>
+  </filter-mapping>
+  <filter-mapping>
+    <filter-name>first</filter-name>
+    <url-pattern>/chain/*</url-pattern>
+  </filter-mapping>
+
+  <session-config>
+    <session-timeout>30</session-timeout>
+    <cookie-config>
+      <http-only>true</http-only>
+    </cookie-config>
+    <tracking-mode>COOKIE</tracking-mode>
+  </session-config>
+
+  <context-param>
+    <param-name>siteName</param-name>
+    <param-value>WEB100 쇼핑</param-value>
+  </context-param>
+
+  <servlet>
+    <servlet-name>config</servlet-name>
+    <servlet-class>com.join.join.ConfigServlet</servlet-class>
+    <init-param>
+      <param-name>greeting</param-name>
+      <param-value>어서 오세요</param-value>
+    </init-param>
+  </servlet>
+
+  <servlet-mapping>
+    <servlet-name>config</servlet-name>
+    <url-pattern>/config</url-pattern>
+  </servlet-mapping>
+</web-app>
