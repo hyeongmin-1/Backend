@@ -9,5 +9,9 @@ public class Memo {
     public int getId(){return id;}
     public String getText(){return text;}
 
+    public String toJson(){
+        return "{\"id\":" + id + ",\"text\":" + Json.quote(text) + "}"; 
+    }
+
     
 }

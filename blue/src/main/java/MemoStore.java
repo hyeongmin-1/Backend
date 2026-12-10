@@ -18,7 +18,7 @@ public class MemoStore {
         memos.add(m);
         return m;
     }
-    public boolean removes(int id){
+    public boolean remove(int id){
         return memos.removeIf(m -> m.getId() == id);
     }
 }
