@@ -1,9 +1,0 @@
-com\guri\guri\KorServlet.class
-LifeCycleServlet.class
-com\guri\guri\EncodingServlet.class
-com\guri\guri\EchoServlet.class
-com\guri\guri\InfoServlet.class
-com\guri\guri\MappingServlet.class
-com\guri\guri\ParamServlet.class
-HelloServlet.class
-com\guri\guri\SharedFieldServlet.class
